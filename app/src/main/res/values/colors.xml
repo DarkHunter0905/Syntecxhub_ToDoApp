@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App UI Colors -->
+    <color name="primaryPurple">#6C47FF</color>
+    <color name="taskBackground">#F6F2F8</color>
+    <color name="taskText">#2D1B3D</color>
+
+</resources>
